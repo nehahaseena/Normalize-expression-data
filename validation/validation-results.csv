@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 normalized rows with finite CPM count_fraction log2_cpm_plus1 and zero-count flags,Normalized 160 rows; CPM range [108.26 43535.54]; 0 NaNs/infs,PASS,outputs/normalized-counts.csv (160 rows 0 nulls 0 zero counts)
+T02,Missing or empty input,Reject empty DataFrame with explicit ValueError; no silent normalization,Raised ValueError: Input dataset is empty.,PASS,validation/validation_log.json (T02)
+T03,Constraint violation,Reject library_size <= 0 or raw_count < 0 with explicit ValueError,Raised ValueError: Negative raw_count values violate domain constraint.,PASS,validation/validation_log.json (T03)
