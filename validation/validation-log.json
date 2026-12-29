@@ -1,0 +1,21 @@
+{
+  "row_count": 160,
+  "columns": ["sample_id", "gene_id", "condition", "raw_count", "library_size"],
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "zero_raw_count_rows": 0,
+  "rows_where_raw_count_gt_library_size": 0,
+  "raw_count_min": 45,
+  "raw_count_median": 2456.5,
+  "raw_count_max": 4928,
+  "library_size_min": 101710,
+  "library_size_median": 322076.5,
+  "library_size_max": 496988,
+  "cpm_min": 108.26,
+  "cpm_median": 8554.77485,
+  "cpm_max": 43535.5422,
+  "condition_counts": {
+    "control": 85,
+    "comparison": 75
+  }
+}
